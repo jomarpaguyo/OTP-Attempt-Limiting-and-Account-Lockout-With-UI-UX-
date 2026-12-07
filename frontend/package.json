@@ -1,1 +1,25 @@
-{"name":"otp-mealy-lab","private":true,"type":"module","scripts":{"dev":"vite","build":"tsc --noEmit && vite build","test":"node --test tests/*.test.mjs"},"dependencies":{"react":"^19","react-dom":"^19","lucide-react":"^0.468","@xyflow/react":"^12","framer-motion":"^12","tailwindcss":"^4","@tailwindcss/vite":"^4"},"devDependencies":{"vite":"^7","typescript":"^5","@types/react":"^19","@types/react-dom":"^19"}}
+{
+  "name": "otp-mealy-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19",
+    "lucide-react": "^0.468",
+    "@xyflow/react": "^12",
+    "framer-motion": "^12",
+    "tailwindcss": "^4",
+    "@tailwindcss/vite": "^4"
+  },
+  "devDependencies": {
+    "vite": "^7",
+    "typescript": "^5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  }
+}

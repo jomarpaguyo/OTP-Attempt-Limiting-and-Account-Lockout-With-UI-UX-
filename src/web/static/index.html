@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101a30">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101a30" />
     <title>OTP Control Room — Authentication Demonstrator</title>
-    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="stylesheet" href="/static/styles.css" />
     <script src="/static/app.js" defer></script>
   </head>
   <body>
@@ -32,8 +32,8 @@
           <p class="eyebrow">AUTHENTICATION SYSTEMS LAB</p>
           <h1>OTP attempt limiter</h1>
           <p class="intro-copy">
-            Explore how a finite-state machine coordinates OTP verification,
-            expiration, and account lockout.
+            Explore how a finite-state machine coordinates OTP verification, expiration,
+            and account lockout.
           </p>
         </div>
         <div class="scope-note">
@@ -53,8 +53,8 @@
           </div>
 
           <p class="panel-description">
-            Request a demonstration code, then submit it for backend
-            verification. The code is not shown in this panel.
+            Request a demonstration code, then submit it for backend verification. The
+            code is not shown in this panel.
           </p>
 
           <div class="user-status-card">
@@ -67,7 +67,12 @@
             </span>
           </div>
 
-          <div id="userNotice" class="notice notice-info" role="status" aria-live="polite">
+          <div
+            id="userNotice"
+            class="notice notice-info"
+            role="status"
+            aria-live="polite"
+          >
             Request an OTP to begin the demonstration.
           </div>
 
@@ -88,7 +93,11 @@
             <p class="timer-footnote">The backend timer is authoritative.</p>
           </div>
 
-          <button id="requestOtpBtn" class="button button-primary button-wide" type="button">
+          <button
+            id="requestOtpBtn"
+            class="button button-primary button-wide"
+            type="button"
+          >
             <span aria-hidden="true">＋</span>
             Request OTP
           </button>
@@ -104,7 +113,7 @@
               maxlength="6"
               placeholder="000000"
               aria-describedby="otpHelp"
-            >
+            />
             <p id="otpHelp" class="field-help">
               Enter the demonstration code issued by the backend.
             </p>
@@ -129,8 +138,8 @@
 
           <div class="user-footnote">
             <span class="shield-icon" aria-hidden="true">◇</span>
-            Your code is checked by the backend. The browser never decides
-            whether it is correct.
+            Your code is checked by the backend. The browser never decides whether it is
+            correct.
           </div>
         </section>
 
@@ -152,7 +161,9 @@
           <div class="demo-code-card">
             <div class="code-card-heading">
               <div>
-                <span class="demo-label"><span></span> LOCAL DEMO MODE — DEMO ONLY</span>
+                <span class="demo-label"
+                  ><span></span> LOCAL DEMO MODE — DEMO ONLY</span
+                >
                 <p>Current generated OTP</p>
               </div>
               <span class="code-lock" aria-hidden="true">⌑</span>
@@ -160,9 +171,7 @@
             <div id="monitorOtp" class="demo-code" aria-label="Developer-only OTP">
               — — — — — —
             </div>
-            <p id="monitorOtpStatus" class="code-caption">
-              No active code
-            </p>
+            <p id="monitorOtpStatus" class="code-caption">No active code</p>
           </div>
 
           <div class="monitor-grid">
@@ -212,7 +221,10 @@
               <span class="flow-arrow" aria-hidden="true">→</span>
               <div>
                 <span class="micro-label">INPUT / OUTPUT</span>
-                <strong><span id="lastInput">—</span><i>/</i><span id="lastOutput">—</span></strong>
+                <strong
+                  ><span id="lastInput">—</span><i>/</i
+                  ><span id="lastOutput">—</span></strong
+                >
               </div>
               <span class="flow-arrow" aria-hidden="true">→</span>
               <div>
@@ -236,7 +248,9 @@
               </div>
               <div class="diagram-controls" aria-label="Diagram controls">
                 <button id="zoomOutBtn" type="button" aria-label="Zoom out">−</button>
-                <button id="zoomResetBtn" type="button" aria-label="Reset diagram zoom">Fit</button>
+                <button id="zoomResetBtn" type="button" aria-label="Reset diagram zoom">
+                  Fit
+                </button>
                 <button id="zoomInBtn" type="button" aria-label="Zoom in">＋</button>
               </div>
             </div>
@@ -250,7 +264,8 @@
               >
                 <title id="diagramSvgTitle">OTP Mealy machine state diagram</title>
                 <desc id="diagramSvgDescription">
-                  Generated from the backend's formal states and transition/output tables.
+                  Generated from the backend's formal states and transition/output
+                  tables.
                 </desc>
                 <defs>
                   <marker
@@ -272,7 +287,9 @@
             </div>
             <div class="diagram-legend">
               <span><i class="legend-dot legend-current"></i> Current state</span>
-              <span><i class="legend-line legend-latest"></i> Most recent transition</span>
+              <span
+                ><i class="legend-line legend-latest"></i> Most recent transition</span
+              >
               <span><i class="legend-line"></i> Other machine mappings</span>
             </div>
           </section>
@@ -295,7 +312,11 @@
               <label class="search-field">
                 <span aria-hidden="true">⌕</span>
                 <span class="sr-only">Search transitions</span>
-                <input id="mappingSearch" type="search" placeholder="Search input or output">
+                <input
+                  id="mappingSearch"
+                  type="search"
+                  placeholder="Search input or output"
+                />
               </label>
             </div>
             <div class="table-scroll">
@@ -335,7 +356,8 @@
                 </div>
               </div>
               <p class="simulation-note">
-                These effects are local simulations. No real SMS or account system is connected.
+                These effects are local simulations. No real SMS or account system is
+                connected.
               </p>
               <div id="outputActions" class="output-actions">
                 <p class="empty-actions">No output actions yet.</p>
@@ -343,7 +365,13 @@
             </section>
           </div>
 
-          <p id="monitorError" class="monitor-error" role="status" aria-live="polite" hidden></p>
+          <p
+            id="monitorError"
+            class="monitor-error"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></p>
         </section>
       </div>
 
